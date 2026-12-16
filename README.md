@@ -47,3 +47,7 @@ A term gets a glossary entry when a labelled line puts it in **bold**. The build
 ## Sources
 
 The documents the text draws on are listed at its end. The older ones (tapestry-cli's `docs/NORMALIZATION.md` and glossary, March 2026) are behind the Tapestry Bible and the protocol drafts in places; where they differ, the newer documents hold.
+
+## License
+
+GNU Affero General Public License v3.0. The full text is in [LICENSE](LICENSE).
