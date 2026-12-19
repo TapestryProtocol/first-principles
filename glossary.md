@@ -330,7 +330,7 @@
 
 ### <a id="fulfils"></a>fulfils
 
-**8.0** *Definition.* A **[requirement](#requirement)** is what a line with that label demands of a [tapestry](#tapestry). A tapestry **[fulfils](#fulfils)** a requirement when what the requirement demands is [true](#true) of it. A tapestry is **[well-formed](#well-formed)** when it fulfils requirements 5.11, 5.44, 8.1, 8.21, 8.24, 8.31, 8.4, 8.5 and 8.51.
+**8.0** *Definition.* A **[requirement](#requirement)** is what a line with that label demands of a [tapestry](#tapestry). A tapestry **[fulfils](#fulfils)** a requirement when what the requirement demands is [true](#true) of it. A tapestry is **[well-formed](#well-formed)** when it fulfils requirements 5.11, 5.44, 8.1, 8.21, 8.24, 8.25, 8.4, 8.5 and 8.51.
 
 [Line 8.0 in the treatise](treatise-linked.md#line-8.0)
 
@@ -778,7 +778,7 @@
 
 ### <a id="requirement"></a>requirement
 
-**8.0** *Definition.* A **[requirement](#requirement)** is what a line with that label demands of a [tapestry](#tapestry). A tapestry **[fulfils](#fulfils)** a requirement when what the requirement demands is [true](#true) of it. A tapestry is **[well-formed](#well-formed)** when it fulfils requirements 5.11, 5.44, 8.1, 8.21, 8.24, 8.31, 8.4, 8.5 and 8.51.
+**8.0** *Definition.* A **[requirement](#requirement)** is what a line with that label demands of a [tapestry](#tapestry). A tapestry **[fulfils](#fulfils)** a requirement when what the requirement demands is [true](#true) of it. A tapestry is **[well-formed](#well-formed)** when it fulfils requirements 5.11, 5.44, 8.1, 8.21, 8.24, 8.25, 8.4, 8.5 and 8.51.
 
 [Line 8.0 in the treatise](treatise-linked.md#line-8.0)
 
@@ -1088,6 +1088,6 @@
 
 ### <a id="well-formed"></a>well-formed
 
-**8.0** *Definition.* A **[requirement](#requirement)** is what a line with that label demands of a [tapestry](#tapestry). A tapestry **[fulfils](#fulfils)** a requirement when what the requirement demands is [true](#true) of it. A tapestry is **[well-formed](#well-formed)** when it fulfils requirements 5.11, 5.44, 8.1, 8.21, 8.24, 8.31, 8.4, 8.5 and 8.51.
+**8.0** *Definition.* A **[requirement](#requirement)** is what a line with that label demands of a [tapestry](#tapestry). A tapestry **[fulfils](#fulfils)** a requirement when what the requirement demands is [true](#true) of it. A tapestry is **[well-formed](#well-formed)** when it fulfils requirements 5.11, 5.44, 8.1, 8.21, 8.24, 8.25, 8.4, 8.5 and 8.51.
 
 [Line 8.0 in the treatise](treatise-linked.md#line-8.0)

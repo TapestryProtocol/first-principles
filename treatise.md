@@ -1,6 +1,6 @@
 # Tapestry from First Principles
 
-**Draft under review.** First written on 10 November 2026 and last changed on 2 December 2026. This is not an official Tapestry document, and any line may still change.
+**Draft under review.** First written on 10 November 2026 and last changed on 19 December 2026. This is not an official Tapestry document, and any line may still change.
 
 ## The problem
 
@@ -400,9 +400,9 @@ Read down for vertical integration and across for horizontal. The Irish setter n
 
 ## 8. Well-formedness
 
-**8** A tapestry is well-formed when it fulfils nine requirements. One of them, that there be no orphans, entails a loop, and another makes that loop as short as a loop can be.
+**8** A tapestry is well-formed when it fulfils nine requirements. One of them, that there be no orphans, entails a loop, and another entails one as short as a loop can be.
 
-**8.0** *Definition.* A **requirement** is what a line with that label demands of a tapestry. A tapestry **fulfils** a requirement when what the requirement demands is true of it. A tapestry is **well-formed** when it fulfils requirements 5.11, 5.44, 8.1, 8.21, 8.24, 8.31, 8.4, 8.5 and 8.51.
+**8.0** *Definition.* A **requirement** is what a line with that label demands of a tapestry. A tapestry **fulfils** a requirement when what the requirement demands is true of it. A tapestry is **well-formed** when it fulfils requirements 5.11, 5.44, 8.1, 8.21, 8.24, 8.25, 8.4, 8.5 and 8.51.
 
 **8.01** *Axiom.* A tapestry need not be well-formed. A concept node may lack its superset, and a node may be an instance of no concept. Failures of a requirement are to be found and reported. No statement is kept out because of them.
 
@@ -418,13 +418,15 @@ Read down for vertical integration and across for horizontal. The Irish setter n
 
 **8.24** *Requirement.* Every superset is an instance of the meta-concept named "superset".
 
+**8.25** *Requirement.* Every concept node is an instance of the meta-concept named "class thread header".
+
 **8.3** *Theorem (8.21, 5.43, 4.33, 1.24).* In a well-formed tapestry there is a loop of concept nodes. Take any concept node. By 8.21 it is an instance of some concept, and by 5.43 that concept has a concept node. That node is in turn an instance of some concept, and so on. This is a sequence of concept nodes, each an instance of the concept of the next. The tapestry is finite, so some node comes up twice. From its first appearance to its second, the sequence is a loop.
 
-**8.31** *Requirement.* There is a loop of a single concept node, and only one such loop: exactly one concept node is an instance of the concept it stands for. That concept is the meta-concept that admits exactly the concept nodes.
+**8.31** *Theorem (8.25, 5.43).* In a well-formed tapestry there is a loop of a single concept node. By 8.25 every concept node is an instance of the meta-concept named "class thread header", and by 5.43 that meta-concept has a concept node. So that node is an instance of the concept it stands for. It need not be the only one: wherever every concept node is an instance of some other concept as well, the concept node of that concept is an instance of its own concept too.
 
 **8.32** *Theorem (2.31, 4.14).* The loop of 8.31 is not a loop under membership, which 2.3 excludes. The concept node is an element of a set of nodes. It is not that set, and it is not the concept.
 
-**8.33** *Theorem (8.24, 5.14, 8.23).* A well-formed tapestry has a further loop, which no requirement asks for. The superset of the meta-concept named "superset" is itself a superset. By 8.24 it is an instance of that meta-concept, and so an element of the set it stands for. Where a tapestry also states that the set of all set nodes includes the set of all supersets, as Tapestry's glossary does, the same follows for the superset of the meta-concept named "set". Again no set is an element of itself: the element is a node.
+**8.33** *Theorem (8.24, 5.14, 8.23).* A well-formed tapestry has a further loop. The superset of the meta-concept named "superset" is itself a superset. By 8.24 it is an instance of that meta-concept, and so an element of the set it stands for. Where a tapestry also states that the set of all set nodes includes the set of all supersets, as Tapestry's glossary does, the same follows for the superset of the meta-concept named "set". Again no set is an element of itself: the element is a node.
 
 **8.34** *Theorem (8.21, 5.43, 4.22, 4.33).* If every edge of a well-formed tapestry were explicit, there would be a loop of termination edges, each placing the node given over to the next. An explicit edge has a node given over to it. By 8.21 that node is an instance of some concept, which by 5.43 takes a termination edge to it. That edge would be explicit too, and would need another, and the tapestry is finite. The loop is avoided wherever one of these termination edges is left implicit, which is the default (4.23).
 
@@ -954,7 +956,7 @@ An axiom that serves no part of the problem, and that no theorem rests on, is on
 | 8.1 | One address for each node | 7 |
 | 8.21 | No orphans | 3 |
 | 8.24 | Every superset an instance of the meta-concept named "superset" | 5 |
-| 8.31 | Exactly one concept node that is an instance of its own concept | 9 |
+| 8.25 | Every concept node an instance of the meta-concept named "class thread header" | None |
 | 8.4 | Every node that is placed in a concept's extension meets the schema kept with the concept | 4 |
 | 8.5 | At most one schema node for each concept node | 11 |
 | 8.51 | Short names unique for each author | 10 |
@@ -965,7 +967,7 @@ An axiom that serves no part of the problem, and that no theorem rests on, is on
 - Among paths of class-thread edges, only a class thread places a node in an extension (5.42).
 - Every instance of a concept is valid for it (7.23). The normalization document demands this as its item 4. Here it follows once the conditions of a schema are counted among the concept's, and the requirement is kept for what is stated (8.4).
 - Where a node does not meet a schema, the schema-of edge and the statements that place the node are not all true (7.25), and no observer accepts them together (9.35).
-- The requirement against orphans entails a loop of concept nodes. Tapestry's "class thread anomaly" is the requirement that the loop be of one node (8.3, 8.31).
+- The requirement against orphans entails a loop of concept nodes. The requirement that every concept node be an instance of one meta-concept (8.25) entails a loop of one node, which Tapestry's documents call the "class thread anomaly" (8.3, 8.31). The normalization document demands exactly one such loop, as its item 9. Here at least one is entailed, and nothing excludes more.
 - The superset of the meta-concept named "superset" is an element of the set it stands for (8.33). Tapestry's documents do not mention this.
 - If every edge were explicit there would be a loop of termination edges (8.34). According to the documents the regress would never end. In a finite tapestry it ends in a loop.
 - The extension of a concept is relative to a view (9.31). No axiom claims it directly.
@@ -1025,7 +1027,7 @@ An axiom that serves no part of the problem, and that no theorem rests on, is on
 11. No wire format is given. How statements become signed events is for the protocol specifications.
 12. Tapestry's documents make a node a concept node by its place in the graph: it is the source of an initiation edge. Here, that a node stands for a concept is taken as given (4.13), and 5.11 then requires the edge.
 13. In Tapestry's data, a value for an enumerated property is the name of a node. Here the value is the node itself (7.32).
-14. Tapestry's normalization document has three more numbered items that are not requirements here. Items 2 and 6 are about wire data, and item 8 is what 9.4 to 9.5 treat. A new rulebook is being drafted in the graph-operations notes, and section 8 is to be checked against it once it settles.
+14. Tapestry's normalization document has four more numbered items that are not requirements here. Items 2 and 6 are about wire data, item 8 is what 9.4 to 9.5 treat, and 8.31 departs from item 9. A new rulebook is being drafted in the graph-operations notes, and section 8 is to be checked against it once it settles.
 15. Which concepts are parts of speech is not settled. This section gives four: noun, verb, adjective and adverb (11.3). Words such as "the", "she", "of" and "and" fit none of the four, and English grammar gives them parts of speech of their own.
 16. Nothing here requires one entry for each word. Two authors may make entries that stand for one word, as they may make concept nodes that stand for one concept (9.4). How a lexicon treats two such entries is not settled.
 17. Subject and object are defined for statements (13.2), not for sentences. Which word of a sentence names a statement's subject is a matter of grammar, which is not treated.
